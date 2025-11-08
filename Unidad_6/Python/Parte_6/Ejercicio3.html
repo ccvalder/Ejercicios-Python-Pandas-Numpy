@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3 - Tabla de multiplicar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        h1 {
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ejercicio 3 - Tabla de multiplicar</h1>
+    <p>Tabla de multiplicar: crear un script Solicita un número y muestra al usuario su tabla de multiplicar.</p>
+    <br>
+    <h1>Tabal de multiplicar</h1>
+    <script>
+        var numero = parseInt(prompt("Ingresa un número para ver su tabla de multiplicar:"));
+
+        document.write("<ul>");
+        for (var i = 1; i <= 10; i++) {
+            var resultado = numero * i;
+            document.write("<li>" + numero + " x " + i + " = " + resultado + "</li>");
+        }
+        document.write("</ul>");
+    </script>
+
+</body>
+
+</html>

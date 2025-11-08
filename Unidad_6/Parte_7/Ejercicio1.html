@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Cristian Valderrama">
+    <title>Ejercicio 1 - Validador números pares e impares</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        h1 {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ejercicio 1 - Validador números pares e impares</h1>
+
+<br>
+    <h1>Validador de Números Pares e Impares</h1>
+    <script>
+        var numero = parseInt(prompt("Ingresa un número:"));
+
+        if (isNaN(numero)) {
+            alert("Por favor, ingresa un valor numérico válido.");
+        } else {
+            if (numero % 2 === 0) {
+                alert("El número " + numero + " es par.");
+            } else {
+                alert("El número " + numero + " es impar.");
+            }
+        }
+    </script>
+
+
+</body>
+</html>
